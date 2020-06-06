@@ -1,0 +1,73 @@
+## [GET] ~/banner
+
+### Request - Header
+| 메소드 | 파라미터 |
+|---|---|
+| Content-Type | application/json |
+
+### Response - Body
+- success
+
+```
+{
+    "status": 200,
+    "success": true,
+    "message": "배너 이미지 불러오기 성공",
+    "data": [
+        {
+            "bannerUrl": "http://tineye.com/images/widgets/mona1.jpg",
+        },
+        {
+            "bannerUrl": "http://tineye.com/images/widgets/mona2.jpg",
+        },
+    ]
+}
+```
+
+- fail
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "오류 메세지",
+}
+```
+
+-------------
+
+## [GET] ~/hotming
+
+### Request - Header
+| 메소드 | 파라미터 |
+|---|---|
+| Content-Type | application/json |
+
+### Response - Body
+- success
+
+```
+{
+    "status": 200,
+    "success": true,
+    "message": "핫밍 이미지 불러오기 성공",
+    "data": [
+        {
+            "hotmingUrl": "http://tineye.com/images/widgets/mona1.jpg",
+        },
+        {
+            "hotmingUrl": "http://tineye.com/images/widgets/mona2.jpg",
+        },
+    ]
+}
+```
+
+- fail
+```
+{
+    "status": 400,
+    "success": false,
+    "message": "오류 메세지",
+}
+```
+
+-------------
